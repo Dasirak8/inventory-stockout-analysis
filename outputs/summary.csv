@@ -1,0 +1,4 @@
+period,dates,product_days,observed_hours,stockout_hours,affected_days,full_window_days
+all,97,4850000,77600000,15325567,2135444,194332
+eval,7,350000,5600000,1014031,143438,12541
+train,90,4500000,72000000,14311536,1992006,181791
